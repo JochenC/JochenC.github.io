@@ -16,10 +16,4 @@ For day-ahead markets, I introduced [PriceFM](https://arxiv.org/abs/2508.04875),
 
 For continuous intraday markets, I discussed [OrderFusion](https://arxiv.org/abs/2502.06830), which explicitly models interactions between buy and sell orders. Unlike regular day-ahead time series, intraday markets exhibit irregular trading activity and strategic interactions, motivating architectures that account for market microstructure.
 
-The talk concluded that **generalisation must be designed around the characteristics of each market**. Future research directions include curating specialised training data and combining market forecasting models with physical grid models.
-
-Slides:  
-<iframe src="https://JochenC.github.io/files/Jochen%20Cremer%20-%20Learning%20the%20Grid%20From%20Foundation%20Models%20to%20Market-Aware%20Forecasting%20-%20short.pdf" width="100%" height="600px">
-    This browser does not support PDFs. Please download the PDF to view it: 
-    <a href="https://JochenC.github.io/files/Jochen%20Cremer%20-%20Learning%20the%20Grid%20From%20Foundation%20Models%20to%20Market-Aware%20Forecasting%20-%20short.pdf">Download PDF</a>.
-</iframe>
+The talk concluded that generalisation must be designed around the characteristics of each market. Future research directions include curating specialised training data and combining market forecasting models with physical grid models.

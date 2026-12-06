@@ -12,10 +12,4 @@ At the GridFM Workshop in Porto, I presented joint research with Ali Rajaei (lea
 
 Our approach combines graph neural networks (GNNs) with mixed-integer programming, using the structure of the power grid to inform candidate selection while retaining optimisation for the final decisions. Case studies on IEEE and GOC benchmark systems examined computational efficiency, generalisation under topology changes, and transfer learning across different networks.
 
-A central message was that **topology-aware learning can accelerate optimisation, but transferability cannot be taken for granted**. The results highlighted the remaining challenges of zero-shot generalisation to unseen grids, combining multiple actions, and obtaining labelled training data. These questions are particularly relevant to the broader development of foundation models for power system operations.
-
-Slides:  
-<iframe src="https://JochenC.github.io/files/Jochen%20Cremer%20opt%2029-10-2026.pdf" width="100%" height="600px">
-    This browser does not support PDFs. Please download the PDF to view it: 
-    <a href="https://JochenC.github.io/files/Jochen%20Cremer%20opt%2029-10-2026.pdf">Download PDF</a>.
-</iframe>
+A central message was that topology-aware learning can accelerate optimisation, but transferability cannot be taken for granted. The results highlighted the remaining challenges of zero-shot generalisation to unseen grids, combining multiple actions, and obtaining labelled training data. These questions are particularly relevant to the broader development of foundation models for power system operations.
